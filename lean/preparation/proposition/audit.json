@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The exponent two gives the Hilbert–Schmidt norm. At infinity the reciprocal is zero and the norm is the largest singular value.",
+      "clause": "schatten-norm",
+      "conclusion": "The finite formula is the unnormalized power sum raised to the reciprocal power. The infinite formula uses the scoped Euclidean operator norm.",
+      "definitions": "The first N singular values of the Euclidean operator use zero-based indexing and include multiplicities and any zero entries.",
+      "dependencies": "The Lean definitions use Mathlib singular values, real powers and the scoped Euclidean operator norm.",
+      "hypotheses": "Finite exponents are at least two. The source and target share the same underlying real matrix space.",
+      "nonvacuity": "The zero matrix belongs to the closed unit ball of every positive size, and a single unit entry gives norm one.",
+      "quantifiers": "Every eligible exponent defines a gauge on all real square matrices of the chosen size.",
+      "scope_and_credit": "Sections one point one and two point four of the Prochno and Strzelecki preprint define these real Schatten norms.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index one only the zero map qualifies. At the full dimension only maps of strictly smaller rank qualify.",
+      "clause": "approximation-number",
+      "conclusion": "The nested real infimum and supremum give the approximation number of the identity embedding.",
+      "definitions": "Rank is the dimension of the range. The target gauge measures the difference between the matrix and its linear approximation.",
+      "dependencies": "The definition uses linear maps, their range dimensions, the closed source ball and the target Schatten gauge.",
+      "hypotheses": "The rank is strictly below the index, and the source norm is at most one.",
+      "nonvacuity": "The positive index admits the zero map. The closed source ball contains zero and is compact, so every linear approximation error has a finite supremum.",
+      "quantifiers": "At each parameter tuple the infimum ranges over all eligible real linear maps, and the supremum ranges over the source ball.",
+      "scope_and_credit": "Section one point one gives the definition using operator norm. Taking the supremum on the source ball expands that norm.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index one the whole space is the only eligible subspace. At the full index each eligible subspace has positive dimension.",
+      "clause": "gelfand-number",
+      "conclusion": "The nested real infimum and supremum give the Gelfand number of the identity embedding.",
+      "definitions": "The dimension of the quotient by the subspace is its codimension. The restriction of the identity evaluates the matrix itself in the target gauge.",
+      "dependencies": "The definition uses real submodules, quotient dimension, the source unit ball and the target Schatten gauge.",
+      "hypotheses": "The codimension is strictly below the index. The matrix belongs to the subspace and has source norm at most one.",
+      "nonvacuity": "The whole space qualifies at every positive index and each intersection contains zero. The closed intersection is compact.",
+      "quantifiers": "At each parameter tuple the infimum ranges over eligible real subspaces and the supremum over each intersection with the source ball.",
+      "scope_and_credit": "Section one point one gives this definition as an infimum of the norms of restrictions of the embedding.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The exponent order includes equal pairs, finite source to infinite target, and both exponents infinite.",
+      "clause": "quantifier-order",
+      "conclusion": "The two comparisons hold uniformly in size and index for each allowed pair with the chosen factor.",
+      "definitions": "The exponent type compares finite real values numerically and places infinity above them.",
+      "dependencies": "Section one point two fixes a universal cutoff. Section two point one specifies how comparison factors may depend on the exponents.",
+      "hypotheses": "The cutoff lies strictly between zero and one, and the exponents are ordered with the source at least two.",
+      "nonvacuity": "Distinct finite exponents above two are permitted, and admissible indices exist at every positive size.",
+      "quantifiers": "One absolute cutoff precedes all exponent pairs. A positive comparison factor may depend on the pair and is chosen before all sizes and indices.",
+      "scope_and_credit": "Original Conjecture one point three uses a fixed absolute cutoff. Cutoff transfer by monotonicity and the norm-one identity embedding gives the same assertion with existence of a cutoff.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At an infinite target exponent the size power becomes one. At target exponent two it becomes two.",
+      "clause": "index-interval",
+      "conclusion": "The comparisons apply on the complete intermediate interval intersected with the positive indices through the dimension.",
+      "definitions": "Matrix-space dimension is the squared size. The cutoff inequalities use real coercions and the reciprocal of the target exponent.",
+      "dependencies": "Changing the absolute cutoff transfers the estimate by monotonicity in the index, a bounded ratio of scales, and the inclusion norm of one.",
+      "hypotheses": "Both inequalities are inclusive. The upper threshold subtracts the cutoff times the size to one plus twice the target reciprocal and then adds one.",
+      "nonvacuity": "The threshold gap is at least one. The ceiling of the lower threshold is eligible and at most the dimension for every positive size.",
+      "quantifiers": "Every positive natural size and every positive natural index meeting the restrictions is covered.",
+      "scope_and_credit": "The interval is from Conjecture one point three. Proposition six point one supplies related estimates in separate ranges.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "On the equal exponent diagonal, both numbers and the scale equal one. The infinite target uses reciprocal zero.",
+      "clause": "comparison-and-upper-bound",
+      "conclusion": "The Gelfand number is at most the approximation number, which is at most the factor times the displayed scale.",
+      "definitions": "The two numbers and the scale use the same real Schatten identity and parameter tuple.",
+      "dependencies": "Section two point two gives the first inequality. Proposition six point one and its following remark supply partial estimates.",
+      "hypotheses": "Both comparisons use the ordered exponents and the same positive dimension and index restrictions.",
+      "nonvacuity": "For strictly ordered exponents above two the scale can tend to zero near the upper threshold as the size grows.",
+      "quantifiers": "Both inequalities hold for each allowed index and size with the comparison factor fixed for the exponent pair.",
+      "scope_and_credit": "The upper bound is the conjecture of Prochno and Strzelecki. The remark credits lower estimates to Hinrichs and Michels.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When the exponents agree above two the power is zero. With source exponent two and a strictly larger target exponent the power is one.",
+      "clause": "scale-formula",
+      "conclusion": "The same nondegenerate scale covers finite and infinite targets above two using the two appropriate reciprocals.",
+      "definitions": "The square root applies to the deficiency divided by the squared size. The whole square root is raised to the difference of reciprocals divided by one half minus the target reciprocal.",
+      "dependencies": "Lean uses real subtraction for the deficiency, then real division, square root and the real power.",
+      "hypotheses": "The radicand is positive because the size is positive and the index does not exceed the dimension. Above target exponent two the exponent denominator is positive.",
+      "nonvacuity": "The scale is positive at every admissible size and index. Its nondegenerate power is between zero and one.",
+      "quantifiers": "The scale is a fixed function of size, index and the exponent pair, and the comparison factor is uniform in size and index.",
+      "scope_and_credit": "The comparison scale comes from Conjecture one point three. Proposition six point one contains its own partial upper estimates.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both parts of the printed quotient vanish at this pair. The scale is one throughout the stated interval.",
+      "clause": "schatten-two-endpoint",
+      "conclusion": "The identity lemma makes both numbers equal to one, so a factor of one suffices for this pair.",
+      "definitions": "Among the admissible target exponents, reciprocal one half identifies exponent two and the branch sets the scale to one.",
+      "dependencies": "The identity lemma in the frozen assumptions justifies the reciprocal test and the value in the Lean scale.",
+      "hypotheses": "The spaces on both sides are copies of the same finite dimensional Schatten two space and the index is no larger than its dimension.",
+      "nonvacuity": "Size one and index one are permitted, and the lemma covers every admissible index of every positive size.",
+      "quantifiers": "The branch applies whenever the target exponent is two, which forces the source exponent to be two by order.",
+      "scope_and_credit": "Lemma two point one of the original preprint answers this endpoint of Conjecture one point three.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "dba173cf4b71a1dcd0d0237658e6fed21ab0ccd5204e0abf81354aa70dd79a5f",
+  "repository": "lean4human/L4H-20261213-202641-AB98-SchattenApproximationNumbersFromExponentTwo",
+  "reviewer_operation": "site-review-znzEwCPFfO7ElGwmKDfG8C78xZv8-i7MQr0NynKL54U",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen text and Lean target cover the real matrix norms, rank and codimension definitions, both index thresholds, both comparison directions and the specified scale. Transfer between fixed absolute cutoffs and the identity result at exponent two preserve the required uniformity in matrix size and index and the full original exponent range.",
+  "source_digest": "48c79f75c9e43b3713d881e7275e3c610dad945856f6b3bb0b157838c3c35e15",
+  "target_id": "proposition"
+}
