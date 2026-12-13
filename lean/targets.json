@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "a67c11e4a1cc0fc6f0657ccff74754f4217bcbb8cfb0d4242b69c7bf38a09517",
-      "source": {
-        "revision": "e6fc81ae07917bcc315df820f9f8be352f4e9f0f",
-        "path": "README.md",
-        "sha256": "48c79f75c9e43b3713d881e7275e3c610dad945856f6b3bb0b157838c3c35e15",
-        "authors": [
-          "Joscha Prochno",
-          "Michał Strzelecki"
-        ],
-        "locator": "Page ten, Section one point three, Missing cases and conjectures, Conjecture one point three. 第十页，第一节第三小节“缺失情形与猜想”，猜想一点三。",
-        "prior_credit": "Joscha Prochno and Michał Strzelecki posed the upper bound and established the upper estimates in Proposition six point one. They record the lower bound of Hinrichs and Michels in the following remark.\nJoscha Prochno 和 Michał Strzelecki 提出了该上界，并在命题六点一中给出上界估计。他们在随后的评注中记载了 Hinrichs 和 Michels 的下界。"
-      },
       "reading": {
         "en": {
           "statement": "Does there exist an absolute constant $c\\in(0,1)$ such that for every $2\\le p\\le q\\le\\infty$ there is a constant $C_{p,q}>0$ with the following property? For all positive integers $N$ and $n$ with $1\\le n\\le N^2$ and\n$$\n(1-c)N^2\\le n\\le N^2-cN^{1+2/q}+1,\n$$\nthe identity embedding $I^N_{p,q}\\colon S_p^N\\hookrightarrow S_q^N$ satisfies\n$$\nc_n(I^N_{p,q}) \\le a_n(I^N_{p,q}) \\le C_{p,q}\\,\\Phi_{p,q}(N,n),\n$$\nwhere\n$$\n\\Phi_{p,q}(N,n)=\n\\begin{cases}\n\\left(\\sqrt{\\dfrac{N^2-n+1}{N^2}}\\right)^{\\frac{1/p-1/q}{1/2-1/q}}, & 2<q\\le \\infty,\\\\[6pt]\n1, & p=q=2.\n\\end{cases}\n$$",
@@ -36,7 +23,44 @@
           "title": "指数不小于二的 Schatten 类嵌入逼近数的 Prochno–Strzelecki 猜想",
           "value": "所猜想的上界将与 Gelfand 数和逼近数在中间指标区间内的已知下界达到同一量级。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A target exponent of two forces the source exponent to be two. The identity lemma justifies scale one. The infinite exponent uses the Euclidean operator norm.",
+        "correspondence": {
+          "conclusion": "The Gelfand number is bounded above by the approximation number, and the approximation number is bounded above by the exponent-dependent factor times the prescribed square-root power. At the Schatten two identity the scale is one.",
+          "correspondence": "Lean models finite and infinite exponents explicitly, uses the zero infinite reciprocal in the real cutoff and applies both comparisons with the same size and index as the manuscript.",
+          "definitions": "The spaces are real square matrices with unnormalized Schatten norms. Approximation numbers minimize linear approximation errors over low-rank maps. Gelfand numbers minimize restricted operator norms over low-codimension subspaces.",
+          "hypotheses": "A single absolute cutoff in the open unit interval is used for all ordered exponents from two through infinity. The positive natural index does not exceed the matrix-space dimension and lies between the two inclusive thresholds.",
+          "reviewer": "site-review-znzEwCPFfO7ElGwmKDfG8C78xZv8-i7MQr0NynKL54U",
+          "scope": "The complete statement is the standalone Conjecture one point three, including the endpoint covered by the identity lemma and the infinite exponent.",
+          "source_statement": "Conjecture one point three on page ten of the March 2021 preprint by Prochno and Strzelecki asks for a uniform upper estimate for approximation numbers throughout the stated intermediate interval."
+        },
+        "dependencies": "The comparison uses the norms and definitions in the preprint, monotonicity in the index, the norm-one inclusion and Lemma two point one for the boundary case.",
+        "domains": "The size and index are natural numbers. The matrices, maps and subspaces are real. Exponents are finite reals at least two or infinity.",
+        "evidence": {
+          "audit_sha256": "97ada614b99359d2c6140db6ef01fc305543c513cd857d1bd1abd35d6f50191b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "dba173cf4b71a1dcd0d0237658e6fed21ab0ccd5204e0abf81354aa70dd79a5f"
+        },
+        "nonvacuity": "The ceiling of the lower threshold gives an admissible index for each positive size. The zero map and whole subspace qualify and the zero matrix is in every restricted ball.",
+        "preparer": "site-publication-e6fc81ae07917bcc315df820f9f8be352f4e9f0f",
+        "reviewer": "site-review-znzEwCPFfO7ElGwmKDfG8C78xZv8-i7MQr0NynKL54U",
+        "source_sha256": "48c79f75c9e43b3713d881e7275e3c610dad945856f6b3bb0b157838c3c35e15",
+        "target_digest": "a67c11e4a1cc0fc6f0657ccff74754f4217bcbb8cfb0d4242b69c7bf38a09517"
+      },
+      "source": {
+        "authors": [
+          "Joscha Prochno",
+          "Michał Strzelecki"
+        ],
+        "locator": "Page ten, Section one point three, Missing cases and conjectures, Conjecture one point three. 第十页，第一节第三小节“缺失情形与猜想”，猜想一点三。",
+        "path": "README.md",
+        "prior_credit": "Joscha Prochno and Michał Strzelecki posed the upper bound and established the upper estimates in Proposition six point one. They record the lower bound of Hinrichs and Michels in the following remark.\nJoscha Prochno 和 Michał Strzelecki 提出了该上界，并在命题六点一中给出上界估计。他们在随后的评注中记载了 Hinrichs 和 Michels 的下界。",
+        "revision": "e6fc81ae07917bcc315df820f9f8be352f4e9f0f",
+        "sha256": "48c79f75c9e43b3713d881e7275e3c610dad945856f6b3bb0b157838c3c35e15"
+      },
+      "state": "ready",
+      "target_digest": "a67c11e4a1cc0fc6f0657ccff74754f4217bcbb8cfb0d4242b69c7bf38a09517"
     }
   }
 }
