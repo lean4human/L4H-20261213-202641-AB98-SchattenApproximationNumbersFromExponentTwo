@@ -9,5 +9,34 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-202641-AB98-SchattenApproximationNumbersFromExponentTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a67c11e4a1cc0fc6f0657ccff74754f4217bcbb8cfb0d4242b69c7bf38a09517",
+      "source": {
+        "revision": "e6fc81ae07917bcc315df820f9f8be352f4e9f0f",
+        "path": "README.md",
+        "sha256": "48c79f75c9e43b3713d881e7275e3c610dad945856f6b3bb0b157838c3c35e15",
+        "authors": [
+          "Joscha Prochno",
+          "Michał Strzelecki"
+        ],
+        "locator": "Page ten, Section one point three, Missing cases and conjectures, Conjecture one point three. 第十页，第一节第三小节“缺失情形与猜想”，猜想一点三。",
+        "prior_credit": "Joscha Prochno and Michał Strzelecki posed the upper bound and established the upper estimates in Proposition six point one. They record the lower bound of Hinrichs and Michels in the following remark.\nJoscha Prochno 和 Michał Strzelecki 提出了该上界，并在命题六点一中给出上界估计。他们在随后的评注中记载了 Hinrichs 和 Michels 的下界。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist an absolute constant $c\\in(0,1)$ such that for every $2\\le p\\le q\\le\\infty$ there is a constant $C_{p,q}>0$ with the following property? For all positive integers $N$ and $n$ with $1\\le n\\le N^2$ and\n$$\n(1-c)N^2\\le n\\le N^2-cN^{1+2/q}+1,\n$$\nthe identity embedding $I^N_{p,q}\\colon S_p^N\\hookrightarrow S_q^N$ satisfies\n$$\nc_n(I^N_{p,q}) \\le a_n(I^N_{p,q}) \\le C_{p,q}\\,\\Phi_{p,q}(N,n),\n$$\nwhere\n$$\n\\Phi_{p,q}(N,n)=\n\\begin{cases}\n\\left(\\sqrt{\\dfrac{N^2-n+1}{N^2}}\\right)^{\\frac{1/p-1/q}{1/2-1/q}}, & 2<q\\le \\infty,\\\\[6pt]\n1, & p=q=2.\n\\end{cases}\n$$",
+          "title": "Prochno–Strzelecki conjecture on approximation numbers of Schatten embeddings with exponents at least two",
+          "value": "The conjectured upper bound would match the known lower scale for Gelfand and approximation numbers across the intermediate range of indices."
+        },
+        "zh": {
+          "statement": "是否存在绝对常数 $c\\in(0,1)$，使得对每组满足 $2\\le p\\le q\\le\\infty$ 的指数，都存在常数 $C_{p,q}>0$，使下列结论成立？对所有满足 $1\\le n\\le N^2$ 以及\n$$\n(1-c)N^2\\le n\\le N^2-cN^{1+2/q}+1,\n$$\n的正整数 $N$ 和 $n$，恒等嵌入 $I^N_{p,q}\\colon S_p^N\\hookrightarrow S_q^N$ 满足\n$$\nc_n(I^N_{p,q}) \\le a_n(I^N_{p,q}) \\le C_{p,q}\\,\\Phi_{p,q}(N,n),\n$$\n其中\n$$\n\\Phi_{p,q}(N,n)=\n\\begin{cases}\n\\left(\\sqrt{\\dfrac{N^2-n+1}{N^2}}\\right)^{\\frac{1/p-1/q}{1/2-1/q}}, & 2<q\\le \\infty,\\\\[6pt]\n1, & p=q=2.\n\\end{cases}\n$$",
+          "title": "指数不小于二的 Schatten 类嵌入逼近数的 Prochno–Strzelecki 猜想",
+          "value": "所猜想的上界将与 Gelfand 数和逼近数在中间指标区间内的已知下界达到同一量级。"
+        }
+      }
+    }
+  }
 }
